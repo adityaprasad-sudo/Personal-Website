@@ -16,11 +16,19 @@
 <div class="logo">
     <span id="texttop"></span><span class="name" id="name1"></span>
 </div>        <div class="menumobil menupc">
-           <div class="icon" aria-hidden="true"></div>
+           <div class="open" aria-hidden="true"></div>
+           <div class="close" aria-hidden="true"></div>
         </div>
     </div>
     
-
-    <script src="script.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "gsap": "https://esm.sh/gsap",
+    "gsap/ScrollTrigger": "https://esm.sh/gsap/ScrollTrigger"
+  }
+}
+</script>
+    <script type="module" src="script.js"></script>
 </body>
 </html>
