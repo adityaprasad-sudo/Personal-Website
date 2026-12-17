@@ -47,4 +47,22 @@ gsap.from(".menumobil", {
     x: 500,
     ease: "power2.out"
 })
+const menupcid = document.getElementById('menupcid')
+const menuclasses = menupcid.querySelectorAll('.menubtn')
+window.addEventListener('pointermove', (event) => {
+  const x = event.clientX;
+  const y = event.clientY;
+  const pageX = event.pageX;
+  const pageY = event.pageY;
+})
 
+gsap.from('#menupcid .menubtn',{
+        duration: 0.5,
+       opacity: 0,
+    y: -500,
+    ease: "power2.out",
+    delay: 0.5,
+    stagger: {
+  each: 0.15,
+  from: 'end'
+}})
