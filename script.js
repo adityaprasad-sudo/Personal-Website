@@ -28,6 +28,7 @@ function openclose(hidebtn, openbtn){
         ease: "back.out(1.7)",
     });
 }
+
 const openbutton = document.querySelector('.open');
 const closebutton = document.querySelector('.close');
 openbutton.addEventListener('click', () => {
